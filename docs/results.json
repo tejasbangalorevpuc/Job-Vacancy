@@ -1,7 +1,32 @@
 {
-  "last_run": "2026-12-25T10:57:20.966994Z",
-  "new_this_run": [],
+  "last_run": "2026-12-26T10:28:46.408187Z",
+  "new_this_run": [
+    {
+      "hash": "dba06a214fe8ecf12c01cb8b655b36c8b685e73bf34d45a7c60dfb43969be603",
+      "org": "IISc Bengaluru",
+      "source_url": "https://www.iisc.ac.in/careers/",
+      "line": "Recruitment for the post of Assistant Registrar on a Direct Recruitment",
+      "matched_keywords": [
+        "Assistant Registrar"
+      ],
+      "relevance": "Medium",
+      "pay_protection": "Unclear — check advertisement",
+      "first_seen": "2026-12-26T10:28:46.408187Z"
+    }
+  ],
   "all_matches": [
+    {
+      "hash": "dba06a214fe8ecf12c01cb8b655b36c8b685e73bf34d45a7c60dfb43969be603",
+      "org": "IISc Bengaluru",
+      "source_url": "https://www.iisc.ac.in/careers/",
+      "line": "Recruitment for the post of Assistant Registrar on a Direct Recruitment",
+      "matched_keywords": [
+        "Assistant Registrar"
+      ],
+      "relevance": "Medium",
+      "pay_protection": "Unclear — check advertisement",
+      "first_seen": "2026-12-26T10:28:46.408187Z"
+    },
     {
       "hash": "ed8bc0a84494feb9b14de39203e5d593a4ad02bd24ef6312949a5aac8795a16e",
       "org": "ISRO ISAC/URSC Bengaluru",
